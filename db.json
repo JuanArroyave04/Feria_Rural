@@ -1,0 +1,69 @@
+{
+  "visitantes": [
+    {
+      "id": "VIS-001",
+      "nombre": "Ana Martinez",
+      "correo": "ana.martinez@example.com",
+      "telefono": "3001234567",
+      "municipio": "Santa Elena",
+      "interes": "Productos agrícolas",
+      "comentario": "Deseo recibir información sobre el catálogo de productos.",
+      "consentimiento": true,
+      "fecha": "2026-05-01T09:00:00.000Z",
+      "actualizado": "2026-05-01T09:00:00.000Z"
+    },
+    {
+      "id": "VIS-002",
+      "nombre": "Luis Gomez",
+      "correo": "luis.gomez@example.com",
+      "telefono": "3119876543",
+      "municipio": "San Cristobal",
+      "interes": "Talleres",
+      "comentario": "Estoy interesado en los talleres de agricultura sostenible.",
+      "consentimiento": true,
+      "fecha": "2026-05-02T10:30:00.000Z",
+      "actualizado": "2026-05-02T10:30:00.000Z"
+    },
+    {
+      "id": "VIS-003",
+      "nombre": "Mariana Ruiz",
+      "correo": "mariana.ruiz@example.com",
+      "telefono": "3202223344",
+      "municipio": "Bello",
+      "interes": "Voluntariado",
+      "comentario": "Quiero apoyar la feria rural digital como voluntaria.",
+      "consentimiento": true,
+      "fecha": "2026-05-03T14:15:00.000Z",
+      "actualizado": "2026-05-03T14:15:00.000Z"
+    }
+  ],
+  "bugs": [
+    {
+      "id": "BUG-001",
+      "titulo": "La tabla no se actualizaba después de guardar",
+      "area": "JavaScript / Datos",
+      "prioridad": "Alta",
+      "estado": "Corregido",
+      "descripcion": "El registro se guardaba en JSON Server, pero la tabla no se recargaba automáticamente.",
+      "evidencia": "evidencias/antes/tabla-no-actualiza.png"
+    },
+    {
+      "id": "BUG-002",
+      "titulo": "Teléfono permitía longitudes incorrectas",
+      "area": "Validación",
+      "prioridad": "Alta",
+      "estado": "Corregido",
+      "descripcion": "La validación aceptaba teléfonos con menos de 10 dígitos.",
+      "evidencia": "evidencias/antes/telefono-invalido.png"
+    },
+    {
+      "id": "BUG-003",
+      "titulo": "No existía control de duplicados",
+      "area": "Integridad de datos",
+      "prioridad": "Alta",
+      "estado": "Corregido",
+      "descripcion": "El sistema podía registrar el mismo correo o celular más de una vez.",
+      "evidencia": "evidencias/antes/duplicados.png"
+    }
+  ]
+}

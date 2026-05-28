@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Proyecto Semana 14 de QA, retroalimentación y JSON Server para una Feria Rural Digital." />
+    <title>Feria Rural Digital | QA Semana 14</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav" aria-label="Navegación principal">
+        <div class="container">
+          <a class="navbar-brand fw-bold d-flex align-items-center" href="#inicio">
+            <span class="brand-icon"><i class="bi bi-flower1"></i></span>
+            Feria Rural Digital
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+              <li class="nav-item"><a class="nav-link" href="#registro">Registro</a></li>
+              <li class="nav-item"><a class="nav-link" href="#registros">Visitantes</a></li>
+              <li class="nav-item"><a class="nav-link" href="#analisis">Análisis</a></li>
+              <li class="nav-item"><a class="nav-link" href="#qa">QA</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="container hero-content">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+              <p class="eyebrow">Semana 14 | QA, JSON Server y plan de mejora</p>
+              <h1 id="hero-title" class="display-4 fw-bold">Proyecto web validado, documentado y listo para revisión técnica</h1>
+              <p class="lead hero-lead">
+                Registro profesional de visitantes para una feria rural digital. La aplicación permite probar validaciones, revisar datos en JSON Server, diagnosticar bugs, comparar mejoras y demostrar calidad de software.
+              </p>
+              <div class="d-flex gap-3 flex-wrap hero-actions">
+                <a href="#registro" class="btn btn-warning btn-lg shadow-sm"><i class="bi bi-ui-checks-grid me-2"></i>Probar formulario</a>
+                <a href="docs/registro-bugs.md" class="btn btn-outline-light btn-lg"><i class="bi bi-bug me-2"></i>Ver bugs documentados</a>
+              </div>
+              <div class="hero-metrics" aria-label="Resumen de capacidades del proyecto">
+                <div><strong id="summaryTotal">0</strong><span>visitantes</span></div>
+                <div><strong id="summaryInterests">0</strong><span>intereses</span></div>
+                <div><strong>100%</strong><span>validación QA</span></div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <article class="hero-card" aria-label="Misión del taller">
+                <div class="hero-image-frame">
+                  <img src="/src/assets-feria.svg" class="img-fluid" alt="Ilustración de feria rural digital con datos, visitantes y productos comunitarios" />
+                </div>
+                <div class="hero-card-body">
+                  <p class="mini-label">Misión del estudiante</p>
+                  <h2 class="h4">Detectar, corregir y demostrar calidad</h2>
+                  <p>El proyecto evidencia validación de datos, manejo de registros, edición, eliminación, exportación, análisis visual y documentación técnica completa.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container my-5" aria-labelledby="objetivos-title">
+        <div class="section-heading text-center mx-auto">
+          <p class="eyebrow text-success">Objetivos del taller</p>
+          <h2 id="objetivos-title">Lo que demuestra esta entrega</h2>
+          <p>La actividad integra aseguramiento de calidad, validación de formularios, consumo de API local, accesibilidad, responsive design y documentación académica.</p>
+        </div>
+        <div class="row g-4">
+          <article class="col-md-6 col-xl-3">
+            <div class="info-card h-100">
+              <i class="bi bi-bug fs-2 text-danger"></i>
+              <h3 class="h5 mt-3">Diagnóstico</h3>
+              <p>Registro priorizado de bugs funcionales, visuales, de validación, accesibilidad y experiencia de usuario.</p>
+            </div>
+          </article>
+          <article class="col-md-6 col-xl-3">
+            <div class="info-card h-100">
+              <i class="bi bi-tools fs-2 text-primary"></i>
+              <h3 class="h5 mt-3">Corrección</h3>
+              <p>Ajustes reales en HTML, CSS, JavaScript y conexión con JSON Server sin romper funcionalidades existentes.</p>
+            </div>
+          </article>
+          <article class="col-md-6 col-xl-3">
+            <div class="info-card h-100">
+              <i class="bi bi-universal-access fs-2 text-success"></i>
+              <h3 class="h5 mt-3">Accesibilidad</h3>
+              <p>Etiquetas correctas, foco visible, textos claros, contraste mejorado y mensajes comprensibles.</p>
+            </div>
+          </article>
+          <article class="col-md-6 col-xl-3">
+            <div class="info-card h-100">
+              <i class="bi bi-graph-up-arrow fs-2 text-warning"></i>
+              <h3 class="h5 mt-3">Mejora continua</h3>
+              <p>Comparación antes/después, pruebas de regresión, coevaluación y plan de mejora priorizado.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container my-5" id="registro" aria-labelledby="registro-title">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="card border-0 form-card h-100">
+              <div class="card-body p-4 p-lg-5">
+                <p class="eyebrow text-success">Formulario validado</p>
+                <h2 id="registro-title" class="h3">Registro de visitantes</h2>
+                <p id="formModeText" class="text-muted">Completa los datos y revisa las validaciones antes de guardar.</p>
+
+                <form id="visitorForm" novalidate>
+                  <div class="mb-3">
+                    <label class="form-label" for="nombre">Nombre completo</label>
+                    <input id="nombre" name="nombre" type="text" class="form-control" placeholder="Ejemplo: Camila Pérez" autocomplete="name" aria-describedby="errorNombre" />
+                    <div class="invalid-feedback" id="errorNombre"></div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label" for="correo">Correo electrónico</label>
+                    <input id="correo" name="correo" type="email" class="form-control" placeholder="nombre@correo.com" autocomplete="email" aria-describedby="errorCorreo" />
+                    <div class="invalid-feedback" id="errorCorreo"></div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label" for="telefono">Celular</label>
+                    <input id="telefono" name="telefono" type="tel" inputmode="numeric" maxlength="10" class="form-control" placeholder="3001234567" autocomplete="tel" aria-describedby="errorTelefono ayudaTelefono" />
+                    <div id="ayudaTelefono" class="form-text">Debe tener exactamente 10 dígitos y comenzar por 3.</div>
+                    <div class="invalid-feedback" id="errorTelefono"></div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label" for="municipio">Municipio o vereda</label>
+                    <input id="municipio" name="municipio" type="text" class="form-control" placeholder="Ejemplo: Santa Elena" aria-describedby="errorMunicipio" />
+                    <div class="invalid-feedback" id="errorMunicipio"></div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label" for="interes">Interés principal</label>
+                    <select id="interes" name="interes" class="form-select" aria-describedby="errorInteres">
+                      <option value="">Selecciona una opción</option>
+                      <option value="Productos agrícolas">Productos agrícolas</option>
+                      <option value="Talleres">Talleres</option>
+                      <option value="Voluntariado">Voluntariado</option>
+                      <option value="Emprendimientos">Emprendimientos</option>
+                    </select>
+                    <div class="invalid-feedback" id="errorInteres"></div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label" for="comentario">Comentario</label>
+                    <textarea id="comentario" name="comentario" class="form-control" rows="4" maxlength="220" placeholder="Describe brevemente el interés del visitante" aria-describedby="errorComentario"></textarea>
+                    <div class="invalid-feedback" id="errorComentario"></div>
+                  </div>
+
+                  <div class="form-check mb-4">
+                    <input id="consentimiento" name="consentimiento" class="form-check-input" type="checkbox" aria-describedby="errorConsentimiento" />
+                    <label class="form-check-label" for="consentimiento">Confirmo que revisé los datos antes de guardar.</label>
+                    <div class="invalid-feedback d-block" id="errorConsentimiento"></div>
+                  </div>
+
+                  <div class="d-grid gap-2">
+                    <button class="btn btn-primary btn-lg" type="submit">
+                      <i class="bi bi-send me-1"></i> <span id="submitLabel">Guardar visitante</span>
+                    </button>
+                    <button id="cancelEditBtn" class="btn btn-outline-secondary d-none" type="button">Cancelar edición</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7" id="registros">
+            <div class="card border-0 h-100 data-card">
+              <div class="card-body p-4 p-lg-5">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4">
+                  <div>
+                    <p class="eyebrow text-success">Datos en JSON Server</p>
+                    <h2 class="h3 mb-1">Registros guardados</h2>
+                    <p class="text-muted mb-0">Tabla conectada a la API local: <code>http://localhost:3001/visitantes</code></p>
+                  </div>
+                  <div class="d-flex gap-2 flex-wrap">
+                    <button id="reloadBtn" class="btn btn-outline-success btn-sm">
+                      <i class="bi bi-arrow-clockwise"></i> Actualizar
+                    </button>
+                    <button id="exportJsonBtn" class="btn btn-outline-primary btn-sm">
+                      <i class="bi bi-filetype-json"></i> JSON
+                    </button>
+                    <button id="exportCsvBtn" class="btn btn-outline-primary btn-sm">
+                      <i class="bi bi-filetype-csv"></i> CSV
+                    </button>
+                  </div>
+                </div>
+
+                <div class="row g-2 mb-3">
+                  <div class="col-md-8">
+                    <label class="visually-hidden" for="searchInput">Buscar registros</label>
+                    <input id="searchInput" class="form-control" type="search" placeholder="Buscar por nombre, correo, celular, municipio o interés" />
+                  </div>
+                  <div class="col-md-4">
+                    <label class="visually-hidden" for="filterInterest">Filtrar por interés</label>
+                    <select id="filterInterest" class="form-select">
+                      <option value="">Todos los intereses</option>
+                      <option value="Productos agrícolas">Productos agrícolas</option>
+                      <option value="Talleres">Talleres</option>
+                      <option value="Voluntariado">Voluntariado</option>
+                      <option value="Emprendimientos">Emprendimientos</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="table-responsive rounded-4 border">
+                  <table class="table table-hover align-middle mb-0">
+                    <caption class="visually-hidden">Tabla de visitantes registrados en la feria rural digital</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Visitante</th>
+                        <th scope="col">Interés y municipio</th>
+                        <th scope="col">Celular</th>
+                        <th scope="col">Fecha</th>
+                        <th scope="col">Acciones</th>
+                      </tr>
+                    </thead>
+                    <tbody id="visitorsTable">
+                      <tr><td colspan="5">Cargando registros...</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div id="emptyState" class="empty-state d-none">
+                  <i class="bi bi-inbox fs-1"></i>
+                  <p>No hay registros para mostrar con los filtros actuales.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container my-5" id="analisis" aria-labelledby="analisis-title">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-5">
+            <div class="card border-0 h-100 analytics-card">
+              <div class="card-body p-4 p-lg-5">
+                <p class="eyebrow text-success">Análisis visual</p>
+                <h2 id="analisis-title" class="h3">Distribución de intereses</h2>
+                <p class="text-muted">El gráfico permite verificar si la información registrada es coherente y útil para tomar decisiones.</p>
+                <div class="chart-frame">
+                  <canvas id="interestChart" aria-label="Gráfico de intereses de visitantes" role="img"></canvas>
+                </div>
+                <div class="summary-strip mt-4">
+                  <div><span>Total filtrado</span><strong id="totalCounter">0</strong></div>
+                  <div><span>Última actualización</span><strong id="summaryLatest">Sin registros</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="card border-0 h-100 qa-card" id="qa">
+              <div class="card-body p-4 p-lg-5">
+                <p class="eyebrow text-warning">Zona QA</p>
+                <h2 class="h3">Checklist técnico antes de entregar</h2>
+                <p>La calidad se demuestra con pruebas, evidencias y explicaciones claras. Esta versión permite revisar funcionalidad, datos, accesibilidad, consola y responsive.</p>
+                <ol class="qa-list">
+                  <li>Prueba datos válidos e inválidos en el formulario.</li>
+                  <li>Verifica que JSON Server reciba, edite y elimine registros.</li>
+                  <li>Revisa consola del navegador y ejecuta <code>npm run check</code>.</li>
+                  <li>Evalúa el diseño en computador y en vista móvil.</li>
+                  <li>Documenta bugs, correcciones, comparación y plan de mejora.</li>
+                </ol>
+                <div class="alert alert-success mb-0" role="status" aria-live="polite" id="appStatus">
+                  Proyecto cargado. Ejecuta JSON Server para comenzar las pruebas.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer py-4">
+      <div class="container d-flex justify-content-between flex-wrap gap-2">
+        <span>Semana 14 - QA y plan de mejora</span>
+        <span>Juan Esteban Rendón Arroyave y Jerónimo Román</span>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/app.js"></script>
+  </body>
+</html>

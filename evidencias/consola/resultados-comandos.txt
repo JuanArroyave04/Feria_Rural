@@ -1,0 +1,16 @@
+Resultados de verificación técnica
+
+1. npm run check
+Resultado: 35/35 puntos de chequeo cumplidos.
+El script confirmó existencia de archivos, estructura semántica, validaciones, control de duplicados, edición, exportación, foco visible, responsive y documentación principal.
+
+2. node --check src/js/*.js scripts/*.mjs
+Resultado: sintaxis JavaScript verificada correctamente.
+
+3. python3 -m json.tool db.json y package.json
+Resultado: JSON válido.
+
+4. npm run build
+Resultado: build de producción generado correctamente con Vite.
+
+Nota: node_modules y dist no se incluyen en el ZIP final para mantener una entrega limpia. Las dependencias se reconstruyen con npm install y el build se vuelve a generar con npm run build.

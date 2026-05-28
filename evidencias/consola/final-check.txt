@@ -1,0 +1,45 @@
+
+> semana14-qa-retroalimentacion-json-server@1.0.0 check
+> node scripts/qa-check.mjs
+
+OK  Existe README.md
+OK  Existe package.json
+OK  Existe db.json
+OK  Existe index.html
+OK  Existe src/js/app.js
+OK  Existe src/js/api.js
+OK  Existe src/js/validation.js
+OK  Existe src/js/ui.js
+OK  Existe src/css/styles.css
+OK  Existe docs/registro-bugs.md
+OK  Existe docs/plan-mejora.md
+OK  Existe docs/co-evaluacion-pares.md
+OK  Existe docs/comparacion-antes-despues.md
+OK  Existe docs/checklist-qa.md
+OK  Existe docs/informe-final.md
+OK  Existe docs/mapa-conceptual.md
+OK  Existe docs/rubrica.md
+OK  El HTML usa atributos alt en imagenes
+OK  El HTML contiene etiqueta main
+OK  El HTML contiene secciones semanticas
+OK  Telefono tiene label asociado
+OK  El proyecto comunica estados con aria-live
+OK  Telefono exige exactamente 10 digitos
+OK  Telefono usa patron colombiano
+OK  Correo usa expresion regular
+OK  El sistema evita duplicados
+OK  Comentario tiene criterio de longitud
+OK  La tabla se recarga despues de cambios
+OK  Existe flujo de edicion
+OK  Existe exportacion CSV y JSON
+OK  El foco de teclado no fue eliminado
+OK  El CSS define foco visible
+OK  El CSS incluye media query responsive
+OK  db.json contiene visitantes y bugs
+OK  La UI escapa HTML en la tabla
+
+Resultado de revision local:
+35/35 puntos de chequeo cumplidos.
+
+Excelente. No se detectaron pendientes automaticos basicos. Revisa tambien capturas y documentos.
+Final static verification OK
